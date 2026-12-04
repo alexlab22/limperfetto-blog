@@ -164,6 +164,17 @@
       "summary" : "Oh Monna mia, dal viso sì gentile, che fate innamorar uomini e cani, Parlar con voi m’ha fatto sì infantile, ché balbettar mi fa come i toscani. O Monna bella, che il cor mio hai r",
       "title" : "Lo pintore",
       "updated" : "2026-12-02T20:53:29Z"
+    },
+    {
+      "category" : "serie",
+      "fingerprint" : "3cb25def459a352a25f83be6a1277ce548405368ffd399750f376ba45ce2fb6b",
+      "id" : "D689E5DA-BD1F-4FB4-9479-2625C71A8BBE",
+      "published" : "2026-12-04T15:37:43Z",
+      "revision" : "6C4C6AB3-EDBA-4D39-9630-404CEF855277",
+      "slug" : "perche-alcune-malattie-si-diffondono-piu-di-altre-il-ruolo-di-r-e-d689e5da",
+      "summary" : "Perché alcune malattie provocano grandi epidemie, mentre altre si trasmettono con più difficoltà? La risposta nasce dall’incontro tra le caratteristiche del microrganismo, le nostr",
+      "title" : "Perché alcune malattie si diffondono più di altre? Il ruolo di R₀ (Erre con zero)",
+      "updated" : "2026-12-04T15:37:43Z"
     }
   ],
   "version" : 1
